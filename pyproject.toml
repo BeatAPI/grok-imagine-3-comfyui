@@ -1,0 +1,14 @@
+[project]
+name = "grok-imagine-3-comfyui"
+description = "Grok Imagine 3 watchlist integration running today on BeatAPI live Grok Imagine Video 1.5 (1–15s 1080p, 64–69% off fal, 7 refs) & companion Image 2.0 ($0.026/img)."
+version = "1.1.0"
+license = { file = "LICENSE" }
+dependencies = ["Pillow>=10.0.0"]
+
+[project.urls]
+Repository = "https://github.com/BeatAPI/grok-imagine-3-comfyui"
+Homepage = "https://beatapi.io/grok-imagine-video-1.5-api"
+
+[tool.comfy]
+PublisherId = "beatapi"
+DisplayName = "BeatAPI Grok Imagine 3 Nodes"
