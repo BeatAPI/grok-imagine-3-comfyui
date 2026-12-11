@@ -15,7 +15,7 @@
 Run **BeatAPI's Grok Imagine 3 / Grok Imagine pipeline** (`grok-imagine-video-1.5`) inside ComfyUI with **zero local GPU VRAM** and **zero third-party HTTP dependencies** (built on Python's stdlib `urllib.request`). Local ComfyUI `IMAGE` tensors are encoded to PNG and uploaded automatically via BeatAPI `POST /v1/files`.
 
 - **Model Page & Docs:** [beatapi.io/grok-imagine-video-1.5-api](https://beatapi.io/grok-imagine-video-1.5-api)
-- **Official Launch & SDK 3.8.0 Guide:** [Grok Imagine Video 1.5 API Guide & Pricing on BeatAPI](https://beatapi.io/blog/grok-imagine-video-1-5-api)
+- **In-Depth Guide & Benchmarks:** [Grok Imagine Video 1.5 API Guide & Pricing on BeatAPI](https://beatapi.io/blog/grok-imagine-video-1-5-api)
 - **All BeatAPI Models:** [beatapi.io/models](https://beatapi.io/models)
 - **Get a BeatAPI API Key:** [beatapi.io/dashboard/apikeys](https://beatapi.io/dashboard/apikeys)
 
